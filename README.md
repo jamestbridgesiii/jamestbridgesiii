@@ -18,7 +18,7 @@
 
 - 🧪 9+ years in **construction materials testing**: soils, concrete, aggregate, HMA
 - ☢️ Radiation Safety Officer, Keep track of nuclear gauges
-- 💻 Self-taught dev. 
+- 💻 Self-taught dev, local offline AI help. 
 - 🎲 Off the clock: running a homebrew D&D world, electrical engineering
 
 ---
